@@ -1,0 +1,25 @@
+# utilities
+streamlit  #frontent
+
+numpy
+pandas
+
+# face recogni
+scikit-learn
+dlib-bin
+
+# install through github(face embedding - uniquely identifies)
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# for database
+supabase #provide databse free
+bcrypt #password hashing
+segno   #qr code generation
+pillow #image processing
+
+
+# edit modify cut into segments the sudio file
+librosa 
+# embedd those audio files to match with the real audios 
+resemblyzer
