@@ -21,6 +21,10 @@ def style_background_home():
 def style_background_dashboard():
     st.markdown(
         """
+
+        h1, h2, h3, h2 span, h3 span {
+            color: #1F2233 !important;
+        }
         <style>
             .stApp {
                 
@@ -92,7 +96,7 @@ def style_base_layout():
 
             button[kind = "tertiary"]{
                 border-radius : 1.5rem !important;
-                background-color :#black ! important;
+                background-color :black ! important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border :none !important;
