@@ -22,13 +22,15 @@ def style_background_dashboard():
     st.markdown(
         """
 
-        h1, h2, h3, h2 span, h3 span {
-            color: #1F2233 !important;
-        }
         <style>
             .stApp {
                 
                 background-color: #E0E3FF !important; #DASHBOARD SCREEN BACKGROUND COLOR
+            }
+
+            
+            h1, h2, h3, h2 span, h3 span {
+                color: #1F2233 !important;
             }
         </style>
         """,
