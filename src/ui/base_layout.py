@@ -92,7 +92,7 @@ def style_base_layout():
 
             button[kind = "tertiary"]{
                 border-radius : 1.5rem !important;
-                background- color :#black ! important;
+                background-color :#black ! important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border :none !important;
@@ -103,5 +103,8 @@ def style_base_layout():
                 transform :scale(1.05)
 }
 
+    [data-testid="stWidgetLabel"] p {
+        color: #1F2233 !important;
+    }
         </style>
     """, unsafe_allow_html=True)
