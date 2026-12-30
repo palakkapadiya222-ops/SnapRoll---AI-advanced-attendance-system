@@ -201,7 +201,7 @@ def teacher_tab_Manage_subjects():
 
     # list all subjects
     subjects = get_teacher_subjects(teacher_id)
-    para_style("Subjects Found: {len(subjects)}")
+    para_style(f"Subjects Found: {len(subjects)}")
 
     if subjects:
         cols = st.columns(2)
