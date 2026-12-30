@@ -114,3 +114,19 @@ def style_base_layout():
     }
         </style>
     """, unsafe_allow_html=True)
+
+    
+def dialog_style():
+    st.markdown("""
+    <style>
+    div[role="dialog"] h1,
+    div[role="dialog"] h2,
+    div[role="dialog"] h2*,
+    div[role="dialog"] p,
+    div[role="dialog"] label,
+    div[role="dialog"] label * {
+        color: white !important;
+    }
+    </style>
+    
+    """, unsafe_allow_html= True)

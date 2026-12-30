@@ -1,8 +1,10 @@
 import streamlit as st
 from src.database.db import create_subject
+from src.ui.base_layout import dialog_style
 
 @st.dialog("Create New Subject")
 def create_subject_dialog(teacher_id):
+    dialog_style()
     st.write("Enter the details of New Subjects")
     sub_id = st.text_input("Subject_code", placeholder = "CS101")
     sub_name = st.text_input("Subject name", placeholder = "ARTIFICIAL INTELLIGENCE")

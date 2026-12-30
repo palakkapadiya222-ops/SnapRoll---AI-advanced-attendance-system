@@ -1,13 +1,15 @@
 import streamlit as st
 from src.database.db import enroll_student_to_subject
 from src.database.config import supabase
+from src.ui.base_layout import dialog_style
 
 import time
 
 
 @st.dialog("Enroll in Subject")
 def enroll_dialog():
-    st.write('Enter the subject code providedd by your teacher to enroll')
+    dialog_style()
+    st.write('Enter the subject code provided by your teacher to enroll')
     join_code = st.text_input('subject code', placeholder = 'CS101')
 
     if st.button('Enroll now', type = 'primary', width = 'stretch'):
