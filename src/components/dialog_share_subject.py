@@ -1,9 +1,11 @@
 import streamlit as st
 import segno
+from src.ui.base_layout import dialog_style
 import io
 
 @st.dialog("Share Class Link")
 def share_subject_dialog(subject_name, subject_code):
+    dialog_style()
     app_domain = "snaproll-ai-system-main.streamlit.app"
     join_url = f"{app_domain}/?join-code={subject_code}"
 
