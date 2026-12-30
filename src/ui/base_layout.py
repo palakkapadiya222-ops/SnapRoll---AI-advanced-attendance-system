@@ -136,6 +136,8 @@ def para_style(text):
 
 def card_style():
     st.markdown("""<style>
+    [role="dialog"],
+    [role="dialog"]
     div[role="dialog"] {background-color: white !important;}
     div[role="dialog"] h1, div[role="dialog"] h2,
     div[role="dialog"] h2 *, div[role="dialog"] p,
