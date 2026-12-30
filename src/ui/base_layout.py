@@ -119,11 +119,20 @@ def style_base_layout():
 def dialog_style():
     st.markdown("""
     <style>
-    div[role="dialog"] ,
-    div[role="dialog"] *,
-    div[role="dialog"] [data-testid="stWidgetLabel"] p {
-        color: white !important;
+    
+    [data-testid="stDialog"] h1,
+    [data-testid="stDialog"] h2,
+    [data-testid="stDialog"] h2 *,
+    [data-testid="stDialog"] p,
+    [data-testid="stDialog"] label,
+    [data-testid="stDialog"] label *,
+    [data-testid="stDialog"] [data-testid="stWidgetLabel"] p,
+    [data-testid="stDialog"] [role="dialog"] > div:first-child,
+    [data-testid="stDialog"] [role="dialog"] > div:first-child * {
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
     }
+    
     </style>
     
     """, unsafe_allow_html= True)

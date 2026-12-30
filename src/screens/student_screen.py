@@ -115,7 +115,7 @@ def student_screen():
     if taken_photo:
         img = np.array(Image.open(taken_photo))
 
-        with st.spinner ('AI is Scanning..'):
+        with st.spinner ('AI is Scanning...'):
             detected, all_ids, num_faces = predict_attendance(img)
 
             if num_faces == 0:
