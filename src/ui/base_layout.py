@@ -136,13 +136,15 @@ def para_style(text):
 
 def card_style():
     st.markdown("""<style>
-    [role="dialog"],
-    [role="dialog"]
-    div[role="dialog"] {background-color: white !important;}
-    div[role="dialog"] h1, div[role="dialog"] h2,
-    div[role="dialog"] h2 *, div[role="dialog"] p,
-    div[role="dialog"] small {color: #111 !important;}
-    div[role="dialog"] button[kind="primary"] p {color: white !important;}
-    div[role="dialog"] [data-testid="stFileUploaderDropzone"]
-    {background-color: #f0f2f6 !important;}
+    [role="dialog"], [role="dialog"] div
+      {background-color: white !important;}
+    [role="dialog"] h1, [role="dialog"] h2,
+    [role="dialog"] h2 *, [role="dialog"] p,
+    [role="dialog"] small {color: #111 !important;}
+    [role="dialog"] button div
+      {background-color: transparent !important;}
+    [role="dialog"] button[kind="primary"] p
+      {color: white !important;}
+    [role="dialog"] [data-testid="stFileUploaderDropzone"]
+      {background-color: #f0f2f6 !important;}
     </style>""", unsafe_allow_html=True)
