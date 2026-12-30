@@ -119,12 +119,9 @@ def style_base_layout():
 def dialog_style():
     st.markdown("""
     <style>
-    div[role="dialog"] h1,
-    div[role="dialog"] h2,
-    div[role="dialog"] h2*,
-    div[role="dialog"] p,
-    div[role="dialog"] label,
-    div[role="dialog"] label * {
+    div[role="dialog"] ,
+    div[role="dialog"] *,
+    div[role="dialog"] [data-testid="stWidgetLabel"] p {
         color: white !important;
     }
     </style>
