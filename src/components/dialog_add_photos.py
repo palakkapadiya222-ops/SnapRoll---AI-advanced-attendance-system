@@ -2,12 +2,13 @@ import streamlit as st
 from src.database.db import enroll_student_to_subject
 from src.database.config import supabase
 from PIL import Image
+from src.ui.base_layout import card_style
 import time
 
 
 @st.dialog("Capture or Upload photos")
 def add_photo_dialog():
-
+    card_style()
     st.write('Add classroom photos to scan for attendance')
 
     if 'photo_tab' not in st.session_state:
