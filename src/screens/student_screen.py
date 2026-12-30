@@ -13,6 +13,8 @@ from src.components.dialog_enroll import enroll_dialog
 from src.components.subject_card import subject_card
 from src.components.dialog_auto_enroll import auto_enroll_dialog
 
+from src.ui.base_layout import para_style
+
 def student_dashboard():
     student_data = st.session_state.student_data
     student_id = student_data['student_id']

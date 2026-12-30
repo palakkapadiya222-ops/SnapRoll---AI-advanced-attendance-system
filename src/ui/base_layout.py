@@ -126,3 +126,9 @@ def dialog_style():
     }
     </style>
     """, unsafe_allow_html=True)
+
+def para_style(text):
+    st.markdown(
+        f'<p style="color: #1e293b !important;">{text}<\p>',
+        unsafe_allow_html= True
+    )

@@ -12,6 +12,7 @@ from src.components.dialog_add_photos import add_photo_dialog
 from src.pipeline.face_pipeline import predict_attendance
 import numpy as np
 from src.database.config import supabase
+from src.ui.base_layout import para_style
 
 from src.components.dialog_voice_attendance import voice_attendance_dialog
 from src.components.dialog_attendance_result import attendance_result_dialog
@@ -200,7 +201,7 @@ def teacher_tab_Manage_subjects():
 
     # list all subjects
     subjects = get_teacher_subjects(teacher_id)
-    st.write("Subjects Found:", len(subjects))
+    para_style("Subjects Found:", len(subjects))
 
     if subjects:
         cols = st.columns(2)
@@ -276,7 +277,7 @@ def teacher_tab_attendance_records():
 
     for(subject, code), group in display_df.groupby(['Subject','Subject Code']):
         st.subheader(f"{subject}({code})")
-        st.write(f"Total Classes:{len(group)}")
+        para_style(f"Total Classes:{len(group)}")
         st.dataframe(
             group[['Time','Attendance Stats']],
             width='stretch',
