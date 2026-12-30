@@ -1,11 +1,13 @@
 import streamlit as st
 from src.database.db import enroll_student_to_subject
 from src.database.config import supabase
+from src.ui.base_layout import dialog_style
 import time
 
 
 @st.dialog("Quick Enrollment")
 def auto_enroll_dialog(subject_code):
+    dialog_style()
     student_id = st.session_state.student_data['student_id']
 
     st.write("dialog_opened", subject_code)
